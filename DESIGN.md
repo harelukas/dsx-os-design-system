@@ -197,7 +197,12 @@ Primary action button. Use for the single most important action on a page or in 
 
 | Property | Type | Values | Default |
 |---|---|---|---|
+| `label` | text | any text | `Create workload` |
+| `icon` | instance_swap | any text | `135:433` |
+| `show icon` | boolean | true, false | false |
 | `state` | variant | `default`, `hover`, `active`, `disabled` | `default` |
+
+Built from: `icon-plus`.
 
 Text styles: `label/md`.
 
@@ -224,7 +229,7 @@ A single table row. Use it inside the rows slot of table, not on its own.
 | `show pool` | boolean | true, false | true |
 | `show utilization` | boolean | true, false | true |
 | `show gpus` | boolean | true, false | true |
-| `node` | text | any text | `gpu-node-014` |
+| `resource` | text | any text | `gpu-node-014` |
 | `gpus` | text | any text | `6 / 8` |
 | `utilization` | text | any text | `87%` |
 | `pool` | text | any text | `training-a` |
@@ -245,6 +250,11 @@ Column headings for table. Already included in table.
 | `show pool` | boolean | true, false | true |
 | `show utilization` | boolean | true, false | true |
 | `show gpus` | boolean | true, false | true |
+| `resource` | text | any text | `Node` |
+| `status` | text | any text | `Status` |
+| `gpus` | text | any text | `GPUs` |
+| `utilization` | text | any text | `Utilization` |
+| `pool` | text | any text | `Pool` |
 
 Text styles: `label/sm`.
 
@@ -269,11 +279,59 @@ One entry in the sidebar navigation. Set the text with the label property and ma
 | Property | Type | Values | Default |
 |---|---|---|---|
 | `label` | text | any text | `label` |
+| `icon` | instance_swap | any text | `135:425` |
 | `state` | variant | `default`, `hover`, `selected` | `default` |
+
+Built from: `icon-overview`.
 
 Text styles: `body/md`, `label/md`.
 
-Color tokens: `interaction/selected/background`, `layer/container/background-hover`, `text/default/color`, `text/muted/color`.
+Color tokens: `interaction/selected/background`, `layer/container/background-hover`, `text/muted/color`.
+
+### icon-overview
+
+Used for the Overview navigation item.
+
+| Property | Type | Values | Default |
+|---|---|---|---|
+
+Color tokens: `text/default/color`.
+
+### icon-nodes
+
+Used for the Nodes navigation item.
+
+| Property | Type | Values | Default |
+|---|---|---|---|
+
+Color tokens: `text/default/color`.
+
+### icon-workloads
+
+Used for the Workloads navigation item.
+
+| Property | Type | Values | Default |
+|---|---|---|---|
+
+Color tokens: `text/default/color`.
+
+### icon-settings
+
+Used for the Settings navigation item.
+
+| Property | Type | Values | Default |
+|---|---|---|---|
+
+Color tokens: `text/default/color`.
+
+### icon-plus
+
+Used on the Create workload button.
+
+| Property | Type | Values | Default |
+|---|---|---|---|
+
+Color tokens: `text/default/color`.
 
 ## Do and Don't
 
