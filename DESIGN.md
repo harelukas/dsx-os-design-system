@@ -100,11 +100,11 @@ Use semantic tokens only. Never reference a primitive from a component or a scre
 | `interaction/emphasis/color` | `neutral/950` `#090b0e` | `neutral/950` `#090b0e` | Label color on top of interaction/emphasis/background |
 | `interaction/selected/background` | `neutral/300` `#ced1d5` | `neutral/700` `#3b3d40` | Background of the currently selected item in navigation or a list |
 | `status/failed/color` | `red/800` `#702926` | `red/300` `#ffbcb6` | Used for text and shape indicators that communicate failure |
-| `status/failed/background` | `red/300` `#ffbcb6` | `red/900` `#491816` | Subtle background for failed indicators such as badges. Pairs with status/failed/color |
+| `status/failed/background` | `red/300` `#ffbcb6` | `red/900` `#491816` | Background for failed indicators such as badges. Pairs with status/failed/color |
 | `support/success/color` | `green/800` `#324d00` | `green/400` `#95ce39` | Used for text and shape indicators that communicate success |
-| `support/success/background` | `green/300` `#b6e078` | `green/900` `#203100` | Subtle background for success indicators such as badges. Pairs with support/success/color |
+| `support/success/background` | `green/300` `#b6e078` | `green/900` `#203100` | Background for success indicators such as badges. Pairs with support/success/color |
 | `support/warning/color` | `yellow/800` `#663600` | `yellow/300` `#e8d059` | Used for text and shape indicators that communicate warning |
-| `support/warning/background` | `yellow/300` `#e8d059` | `yellow/900` `#431f00` | Subtle background for warning indicators such as badges. Pairs with support/warning/color |
+| `support/warning/background` | `yellow/300` `#e8d059` | `yellow/900` `#431f00` | Background for warning indicators such as badges. Pairs with support/warning/color |
 
 **Pairs.** A `color` token is meant to sit on the `background` token of the same group: `interaction/emphasis/color` on `interaction/emphasis/background`, `support/success/color` on `support/success/background`. Text and status colors may also sit on any `layer/` background.
 
