@@ -1,9 +1,9 @@
 """Build tokens.json (W3C Design Tokens format) from the Figma variable export."""
+import datetime
 import json
 import sys
 from pathlib import Path
 
-EXPORT_DATE = "2026-12-09"
 HUE_ORDER = ["neutral", "green", "red", "yellow", "blue"]
 
 
@@ -41,7 +41,8 @@ def token_value(ttype, raw):
     return raw
 
 
-def main(export_dir, out_path):
+def main(export_dir, out_path, export_date=None):
+    export_date = export_date or datetime.date.today().isoformat()
     export_dir = Path(export_dir)
     variables = json.loads((export_dir / "variables.json").read_text())
     styles = json.loads((export_dir / "styles.json").read_text())
@@ -60,7 +61,7 @@ def main(export_dir, out_path):
             "dsx.source": {
                 "tool": "Figma variables",
                 "file": "DSX OS Design System",
-                "exported": EXPORT_DATE,
+                "exported": export_date,
                 "modes": {c["collection"]: c["modes"] for c in variables},
             }
         },
@@ -144,4 +145,4 @@ def main(export_dir, out_path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(*sys.argv[1:4])

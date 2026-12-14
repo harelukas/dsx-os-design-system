@@ -16,17 +16,17 @@ colors:
   interaction-emphasis-color-disabled: "#787b7e"
   interaction-emphasis-color: "#090b0e"
   interaction-selected-background: "#ced1d5"
-  status-failed-color: "#a03c39"
-  status-failed-background: "#ffebe9"
-  support-success-color: "#476f00"
-  support-success-background: "#eaf6d5"
-  support-warning-color: "#8b5300"
-  support-warning-background: "#f7f2cf"
+  status-failed-color: "#702926"
+  status-failed-background: "#ffbcb6"
+  support-success-color: "#324d00"
+  support-success-background: "#b6e078"
+  support-warning-color: "#663600"
+  support-warning-background: "#e8d059"
 typography:
   label-sm:
     fontFamily: "Inter"
     fontSize: "12px"
-    fontWeight: 400
+    fontWeight: 500
     lineHeight: "16px"
   label-md:
     fontFamily: "Inter"
@@ -68,7 +68,7 @@ A small design system for an operations console that manages GPU clusters: an ov
 
 The front matter above holds the light theme values. The tables below give both themes.
 
-**Source of truth.** The Figma file "DSX OS Design System" holds the variables, text styles and components. `tokens.json` is generated from the Figma variables, and this file is generated from `tokens.json`. Neither is edited by hand. Last export: 2026-12-09.
+**Source of truth.** The Figma file "DSX OS Design System" holds the variables, text styles and components. `tokens.json` is generated from the Figma variables, and this file is generated from `tokens.json`. Neither is edited by hand. Last export: 2026-12-14.
 
 **Token layers.**
 
@@ -99,16 +99,16 @@ Use semantic tokens only. Never reference a primitive from a component or a scre
 | `interaction/emphasis/color-disabled` | `neutral/500` `#787b7e` | `neutral/500` `#787b7e` | Label color on top of interaction/emphasis/background-disabled. Low contrast on purpose |
 | `interaction/emphasis/color` | `neutral/950` `#090b0e` | `neutral/950` `#090b0e` | Label color on top of interaction/emphasis/background |
 | `interaction/selected/background` | `neutral/300` `#ced1d5` | `neutral/700` `#3b3d40` | Background of the currently selected item in navigation or a list |
-| `status/failed/color` | `red/700` `#a03c39` | `red/300` `#ffbcb6` | Used for text and shape indicators that communicate failure |
-| `status/failed/background` | `red/100` `#ffebe9` | `red/900` `#491816` | Subtle background for failed indicators such as badges. Pairs with status/failed/color |
-| `support/success/color` | `green/700` `#476f00` | `green/400` `#95ce39` | Used for text and shape indicators that communicate success |
-| `support/success/background` | `green/100` `#eaf6d5` | `green/900` `#203100` | Subtle background for success indicators such as badges. Pairs with support/success/color |
-| `support/warning/color` | `yellow/700` `#8b5300` | `yellow/300` `#e8d059` | Used for text and shape indicators that communicate warning |
-| `support/warning/background` | `yellow/100` `#f7f2cf` | `yellow/900` `#431f00` | Subtle background for warning indicators such as badges. Pairs with support/warning/color |
+| `status/failed/color` | `red/800` `#702926` | `red/300` `#ffbcb6` | Used for text and shape indicators that communicate failure |
+| `status/failed/background` | `red/300` `#ffbcb6` | `red/900` `#491816` | Subtle background for failed indicators such as badges. Pairs with status/failed/color |
+| `support/success/color` | `green/800` `#324d00` | `green/400` `#95ce39` | Used for text and shape indicators that communicate success |
+| `support/success/background` | `green/300` `#b6e078` | `green/900` `#203100` | Subtle background for success indicators such as badges. Pairs with support/success/color |
+| `support/warning/color` | `yellow/800` `#663600` | `yellow/300` `#e8d059` | Used for text and shape indicators that communicate warning |
+| `support/warning/background` | `yellow/300` `#e8d059` | `yellow/900` `#431f00` | Subtle background for warning indicators such as badges. Pairs with support/warning/color |
 
 **Pairs.** A `color` token is meant to sit on the `background` token of the same group: `interaction/emphasis/color` on `interaction/emphasis/background`, `support/success/color` on `support/success/background`. Text and status colors may also sit on any `layer/` background.
 
-**Contrast.** Every permitted text and background pair reaches at least 4.5:1 in both themes (42 pair and theme combinations checked). The lowest is 4.68:1, `support/success/color` on `layer/container/background-hover` in the light theme. Disabled pairs are exempt and sit at 2.78:1 or higher.
+**Contrast.** Every permitted text and background pair reaches at least 4.5:1 in both themes (42 pair and theme combinations checked). The lowest is 5.36:1, `interaction/emphasis/color` on `interaction/emphasis/background-active` in the dark theme. Disabled pairs are exempt and sit at 2.78:1 or higher.
 
 **States.** Each hover, active and selected background resolves to a different primitive from its resting state, from both page surfaces and from every other state, in both themes.
 
@@ -128,7 +128,7 @@ One typeface, Inter, in two weights. Apply a text style to every text layer. Do 
 
 | Style | Size / line height | Weight | Use |
 |---|---|---|---|
-| `label/sm` | 12px / 16px | 400 | Small label for captions, statuses and table metadata |
+| `label/sm` | 12px / 16px | 500 | Small label for captions, statuses and table metadata |
 | `label/md` | 14px / 20px | 500 | Medium label for buttons, tabs and form controls |
 | `metric/2xl` | 32px / 40px | 400 | Large number for a single key value, such as the main figure on a metric card |
 | `body/md` | 14px / 20px | 400 | Default text for table cells and running content |

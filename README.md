@@ -22,9 +22,11 @@ The Figma file "DSX OS Design System" is the source of truth. `tokens.json` is g
 Requires Python 3.
 
 ```
-python3 scripts/build_tokens.py figma-export tokens.json
+python3 scripts/build_tokens.py figma-export tokens.json 2026-12-14
 python3 scripts/build_design_md.py tokens.json figma-export/components.json DESIGN.md
 ```
+
+The last argument of `build_tokens.py` is the export date. Leave it out to use today's date.
 
 `build_tokens.py` stops with an error if a primitive holds an alias, a semantic token holds a raw value, or a text style has an unbound field. `build_design_md.py` stops if any permitted text and background pair falls below 4.5:1.
 
